@@ -15,7 +15,7 @@ Api说明
 
 ## 最通用的api接口
 
-    return res.api(404 ,err, {
+    return res.api(404 , err, {
       code : 1,
       msg  : 'delete failed!'
     });
