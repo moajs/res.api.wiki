@@ -20,7 +20,10 @@ Api说明
       msg  : 'delete failed!'
     });
 
+## 快捷错误处理
 
+    return res.api_error(err);
+    
 ## 其他
 
 像速度限制之类的可以自行增加，参加 http://blog.jobbole.com/41233/
